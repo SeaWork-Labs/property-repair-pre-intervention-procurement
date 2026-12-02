@@ -1,0 +1,20 @@
+version: "3.1.1"
+display_name: "房修前介服务采购商机"
+display_name_en: "Property Repair Pre-Intervention Procurement Assistant"
+short_description: "查询房修前介采购线索并按公告核验服务阶段和范围"
+description: "查询房修前介相关服务采购意向与招标公告，依据原文区分前期介入、维修、查验及物业服务线索。"
+default_prompt: "使用 $property-repair-pre-intervention-procurement 查询房修前介服务采购商机，默认近30天第1页，并按公告核验服务范围及分类。"
+examples_zh:
+  - "查询近30天全国房修前介服务采购意向和招标公告，先展示第1页并附原文链接。"
+  - "核验这份房修前介服务采购公告，整理已披露的服务范围、实施阶段、成果、期限、费用口径和资格。"
+  - "分析某地区近6个月房修前介服务采购样本，区分前期介入、维修、查验及物业服务线索，并说明分类依据和限制。"
+examples_en:
+  - "Find nationwide procurement intentions and tender notices related to property repair pre-intervention services from the past 30 days, starting with page one and citing sources."
+  - "Review this property repair pre-intervention service notice and summarize its disclosed scope, service phase, deliverables, term, fee basis, and qualifications."
+  - "Analyze a regional six-month sample of property repair pre-intervention procurement, distinguishing pre-intervention, repair, inspection, and property services with evidence and limits."
+interface:
+  display_name: "房修前介服务采购商机"
+  short_description: "查询房修前介采购线索并按公告核验服务阶段和范围"
+  icon_small: "./assets/icon.png"
+  icon_large: "./assets/icon.svg"
+  default_prompt: "使用 $property-repair-pre-intervention-procurement 查询房修前介服务采购商机，默认近30天第1页，并按公告核验服务范围及分类。"
